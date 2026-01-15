@@ -4,7 +4,7 @@ An intelligent emergency medical guidance and triage system powered by AI (OpenA
 
 ## ⚠️ Important Disclaimer
 
-This application provides **AI-generated guidance only** and should never replace professional medical care. Always call emergency services (911 in the US) for life-threatening emergencies. This tool is meant to assist while waiting for professional help.
+This application provides **AI-generated guidance only** and should never replace professional medical care. Always call emergency services (911) for life-threatening emergencies. This tool is meant to assist while waiting for professional help.
 
 ## Features
 
